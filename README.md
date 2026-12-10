@@ -14,7 +14,7 @@ The letter names the sick-stomach feeling of a first loss, passes on one honest 
 python3 main.py
 ```
 
-The program writes the letter to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR` when set), validates it is 1–700 characters of UTF-8, and writes defensively to fallback targets so a read-only working directory never fails the run. Pure Python standard library, deterministic, no network.
+The program writes the letter — 655 characters of UTF-8, inside the 1–700 limit — to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR` when set), and writes defensively to fallback targets so a read-only working directory never fails the run. Pure Python standard library, deterministic, no network.
 
 ---
 
